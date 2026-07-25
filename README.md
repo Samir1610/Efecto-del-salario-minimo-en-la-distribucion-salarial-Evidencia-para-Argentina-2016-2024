@@ -82,11 +82,11 @@ The complete thesis can be found here:
 
 ### English
 
-📄 **Minimum Wage and Wage Distribution in Argentina (2016–2024).pdf**
+📄 Minimum Wage and Wage Distribution in Argentina (2016–2024).pdf
 
 ### Spanish
 
-📄 **Minimum Wage and Wage Distribution in Argentina (2016–2024).pdf**
+📄 Minimum Wage and Wage Distribution in Argentina (2016–2024).pdf
 ---
 
 ## Keywords
