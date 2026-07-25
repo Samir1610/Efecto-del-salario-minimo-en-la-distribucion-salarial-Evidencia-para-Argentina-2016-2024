@@ -1,0 +1,2 @@
+# Efecto-del-salario-minimo-en-la-distribucion-salarial-Evidencia-para-Argentina-2016-2024
+This thesis analyzes the impact of Argentina's minimum wage on wage distribution between 2016 and 2024 using household survey microdata and a 2SLS econometric approach. The results show that minimum wage effects are concentrated among low-income workers, particularly in the informal sector, reducing wage inequality.
