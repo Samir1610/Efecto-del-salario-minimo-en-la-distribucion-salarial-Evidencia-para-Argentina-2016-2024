@@ -82,12 +82,11 @@ The complete thesis can be found here:
 
 ### English
 
-📄 Minimum_Wage_and_Wage_Distribution_Argentina_2016-2024.pdf
+📄 [Minimum Wage and Wage Distribution in Argentina (2016–2024)](./Minimum_Wage_and_Wage_Distribution_Argentina_2016-2024.pdf)
 
 ### Spanish
 
-📄 Efecto del salario mínimo sobre la distribución salarial evidencia para Argentina 2016-2024.pdf
----
+📄 [Efecto del salario mínimo sobre la distribución salarial: Evidencia para Argentina (2016–2024)](./Efecto%20del%20salario%20m%C3%ADnimo%20sobre%20la%20distribuci%C3%B3n%20salarial%20evidencia%20para%20Argentina%202016-2024.pdf)
 
 ## Keywords
 
